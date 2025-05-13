@@ -1,0 +1,105 @@
+[
+  {
+    "question": "Which of the following is a semantic HTML element?",
+    "options": [
+      { "id": "a", "value": "<div>" },
+      { "id": "b", "value": "<section>" },
+      { "id": "c", "value": "<span>" },
+      { "id": "d", "value": "<b>" }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "question": "In HTML5, which attribute is used to specify the relationship between a linked document and the current document?",
+    "options": [
+      { "id": "a", "value": "rel" },
+      { "id": "b", "value": "href" },
+      { "id": "c", "value": "target" },
+      { "id": "d", "value": "link" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which element is used for best practice when displaying contact information for the author of an HTML document?",
+    "options": [
+      { "id": "a", "value": "<address>" },
+      { "id": "b", "value": "<contact>" },
+      { "id": "c", "value": "<footer>" },
+      { "id": "d", "value": "<details>" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "What is the correct way to make an image responsive in HTML?",
+    "options": [
+      { "id": "a", "value": "Set the width and height explicitly" },
+      { "id": "b", "value": "Set the width to 100% and height to auto" },
+      { "id": "c", "value": "Use the <picture> element" },
+      { "id": "d", "value": "Use the <img srcset> attribute" }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "question": "Which of the following is true about the <article> element in HTML5?",
+    "options": [
+      { "id": "a", "value": "It represents self-contained content" },
+      { "id": "b", "value": "It is used to group footer elements" },
+      { "id": "c", "value": "It should only be used for media content" },
+      { "id": "d", "value": "It is synonymous with the <div> tag" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which HTML5 element is used for a dialog box or an interactive component?",
+    "options": [
+      { "id": "a", "value": "<section>" },
+      { "id": "b", "value": "<dialog>" },
+      { "id": "c", "value": "<aside>" },
+      { "id": "d", "value": "<main>" }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "question": "Which new input type in HTML5 is used for selecting a specific time?",
+    "options": [
+      { "id": "a", "value": "datetime-local" },
+      { "id": "b", "value": "time" },
+      { "id": "c", "value": "date" },
+      { "id": "d", "value": "week" }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "question": "What is the purpose of the <canvas> element in HTML5?",
+    "options": [
+      { "id": "a", "value": "To create a container for text" },
+      { "id": "b", "value": "To create scalable vector graphics" },
+      {
+        "id": "c",
+        "value": "To draw graphics via scripting (usually JavaScript)"
+      },
+      { "id": "d", "value": "To insert video content" }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "question": "Which attribute of the <script> tag allows asynchronous loading of the script?",
+    "options": [
+      { "id": "a", "value": "async" },
+      { "id": "b", "value": "defer" },
+      { "id": "c", "value": "src" },
+      { "id": "d", "value": "type" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which HTML5 element is used to specify self-contained content that could be distributed independently?",
+    "options": [
+      { "id": "a", "value": "<section>" },
+      { "id": "b", "value": "<article>" },
+      { "id": "c", "value": "<aside>" },
+      { "id": "d", "value": "<div>" }
+    ],
+    "correctOption": "b"
+  }
+]

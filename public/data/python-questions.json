@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Which of the following is the correct file extension for Python files?",
+    "options": [
+      { "id": "a", "value": ".pyth" },
+      { "id": "b", "value": ".pt" },
+      { "id": "c", "value": ".pyt" },
+      { "id": "d", "value": ".py" }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "question": "Which keyword is used to define a function in Python?",
+    "options": [
+      { "id": "a", "value": "def" },
+      { "id": "b", "value": "function" },
+      { "id": "c", "value": "func" },
+      { "id": "d", "value": "define" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which of the following is the correct way to create a dictionary in Python?",
+    "options": [
+      { "id": "a", "value": "{'name': 'John', 'age': 25}" },
+      { "id": "b", "value": "('name': 'John', 'age': 25)" },
+      { "id": "c", "value": "['name': 'John', 'age': 25]" },
+      { "id": "d", "value": "{name: 'John', age: 25}" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which of the following statements is used to exit a loop in Python?",
+    "options": [
+      { "id": "a", "value": "return" },
+      { "id": "b", "value": "break" },
+      { "id": "c", "value": "exit" },
+      { "id": "d", "value": "quit" }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "question": "How do you create a variable with the floating number 2.8?",
+    "options": [
+      { "id": "a", "value": "x = float(2.8)" },
+      { "id": "b", "value": "x = 2.8" },
+      { "id": "c", "value": "Both of the above" },
+      { "id": "d", "value": "None of the above" }
+    ],
+    "correctOption": "c"
+  }
+]

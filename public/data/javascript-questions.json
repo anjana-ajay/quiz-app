@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Which of the following is not a JavaScript data type?",
+    "options": [
+      { "id": "a", "value": "Undefined" },
+      { "id": "b", "value": "Number" },
+      { "id": "c", "value": "Boolean" },
+      { "id": "d", "value": "Float" }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "question": "Which company developed JavaScript?",
+    "options": [
+      { "id": "a", "value": "Netscape" },
+      { "id": "b", "value": "Microsoft" },
+      { "id": "c", "value": "Sun Microsystems" },
+      { "id": "d", "value": "Oracle" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which of the following is used to define a variable in JavaScript?",
+    "options": [
+      { "id": "a", "value": "var" },
+      { "id": "b", "value": "let" },
+      { "id": "c", "value": "const" },
+      { "id": "d", "value": "All of the above" }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "question": "How do you write a comment in JavaScript?",
+    "options": [
+      { "id": "a", "value": "// This is a comment" },
+      { "id": "b", "value": "' This is a comment" },
+      { "id": "c", "value": "# This is a comment" },
+      { "id": "d", "value": "<!-- This is a comment -->" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which symbol is used for single-line comments in JavaScript?",
+    "options": [
+      { "id": "a", "value": "//" },
+      { "id": "b", "value": "/* */" },
+      { "id": "c", "value": "#!" },
+      { "id": "d", "value": "$$" }
+    ],
+    "correctOption": "a"
+  }
+]

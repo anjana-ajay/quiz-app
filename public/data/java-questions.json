@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the size of an int variable in Java?",
+    "options": [
+      { "id": "a", "value": "4 bytes" },
+      { "id": "b", "value": "8 bytes" },
+      { "id": "c", "value": "2 bytes" },
+      { "id": "d", "value": "1 byte" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which of the following is not a Java feature?",
+    "options": [
+      { "id": "a", "value": "Object-Oriented" },
+      { "id": "b", "value": "Use of pointers" },
+      { "id": "c", "value": "Platform Independent" },
+      { "id": "d", "value": "Secure" }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "question": "Which of these cannot be used for a variable name in Java?",
+    "options": [
+      { "id": "a", "value": "identifier" },
+      { "id": "b", "value": "variable" },
+      { "id": "c", "value": "string" },
+      { "id": "d", "value": "volatile" }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "question": "Which of the following is a valid declaration of a char?",
+    "options": [
+      { "id": "a", "value": "char ch = 'A';" },
+      { "id": "b", "value": "char ch = A;" },
+      { "id": "c", "value": "char ch = \"A\";" },
+      { "id": "d", "value": "char ch = '\"A\"';" }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "question": "Which of the following is the correct way of importing an entire package in Java?",
+    "options": [
+      { "id": "a", "value": "import package.*;" },
+      { "id": "b", "value": "import package;" },
+      { "id": "c", "value": "include package.*;" },
+      { "id": "d", "value": "import package.**;" }
+    ],
+    "correctOption": "a"
+  }
+]

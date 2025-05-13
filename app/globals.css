@@ -25,3 +25,46 @@ body {
     text-wrap: balance;
   }
 }
+
+button {
+  background-color: #c53030;
+  color: white;
+  font-size: 1.125rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  padding: 16px;
+  transition: background-color 0.1s ease-in-out, color 0.1s ease-in-out,
+    border 0.1s ease-in-out;
+  text-transform: uppercase;
+}
+
+button:hover:not(:disabled) {
+  background-color: white;
+  color: #c53030;
+  border: 2px solid #c53030;
+}
+
+button:disabled {
+  opacity: 50%;
+  cursor: not-allowed;
+  border: none;
+}
+
+.button-green {
+  background-color: #38a169;
+}
+
+.button-green:hover {
+  border: 2px solid #38a169 !important;
+  color: #38a169 !important;
+}
+
+.button-gray {
+  background-color: gray;
+}
+
+.button-gray:hover {
+  border: 2px solid gray !important;
+  color: gray !important;
+}
